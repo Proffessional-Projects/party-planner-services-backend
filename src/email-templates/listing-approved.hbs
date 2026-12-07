@@ -1,0 +1,123 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>Listing Approved</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px 10px 0 0;
+      }
+      .content {
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 0 0 10px 10px;
+      }
+      .success-badge {
+        background: #10b981;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        display: inline-block;
+        font-weight: bold;
+        margin: 20px 0;
+      }
+      .listing-card {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #10b981;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .info-box {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #667eea;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .cta-button {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin: 20px 0;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #666;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class='header'>
+      <h1>🎉 Listing Approved!</h1>
+    </div>
+    <div class='content'>
+      <div class='success-badge'>✓ Approved</div>
+
+      <p>Hello <strong>{{vendorName}}</strong>,</p>
+
+      <p>Great news! Your listing has been successfully reviewed and approved by our admin team.</p>
+
+      <div class='listing-card'>
+        <h3>{{listingTitle}}</h3>
+        <p><strong>Type:</strong> {{listingType}}</p>
+        {{#if category}}
+          <p><strong>Category:</strong> {{category}}</p>
+        {{/if}}
+        {{#if price}}
+          <p><strong>Price:</strong> ${{price}}</p>
+        {{/if}}
+      </div>
+
+      <div class='info-box'>
+        <h3>What's Next?</h3>
+        <ul>
+          <li>✅ Your listing is now live and visible to customers</li>
+          <li>✅ Customers can browse, favorite, and book your listing</li>
+          <li>✅ You'll receive notifications for new bookings</li>
+          <li>✅ You can manage your listing from your dashboard</li>
+        </ul>
+      </div>
+
+      {{#if reason}}
+        <div class='info-box'>
+          <h4>Admin Note:</h4>
+          <p>{{reason}}</p>
+        </div>
+      {{/if}}
+
+      <p>Start receiving bookings today!</p>
+
+      <center>
+        <a href='{{dashboardUrl}}' class='cta-button'>View Listing</a>
+      </center>
+
+      <p>If you have any questions, feel free to reach out to our support team at <a href='{{supportUrl}}'>Support Center</a>.</p>
+
+      <p>Best regards,<br />
+        <strong>Party-Go Team</strong></p>
+    </div>
+
+    <div class='footer'>
+      <p>This is an automated notification email. Please do not reply to this email.</p>
+      <p>&copy; {{year}} Party-Go. All rights reserved.</p>
+    </div>
+  </body>
+</html>

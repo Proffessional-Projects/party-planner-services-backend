@@ -1,0 +1,130 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>Listing Update</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px 10px 0 0;
+      }
+      .content {
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 0 0 10px 10px;
+      }
+      .warning-badge {
+        background: #ef4444;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        display: inline-block;
+        font-weight: bold;
+        margin: 20px 0;
+      }
+      .listing-card {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #ef4444;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .reason-box {
+        background: #fff3cd;
+        padding: 20px;
+        border-left: 4px solid #ffc107;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .info-box {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #667eea;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .cta-button {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin: 20px 0;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #666;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class='header'>
+      <h1>Update on Your Listing</h1>
+    </div>
+    <div class='content'>
+      <div class='warning-badge'>⚠️ Rejected</div>
+
+      <p>Hello <strong>{{vendorName}}</strong>,</p>
+
+      <p>We've reviewed your listing submission and unfortunately, it does not meet our current requirements.</p>
+
+      <div class='listing-card'>
+        <h3>{{listingTitle}}</h3>
+        <p><strong>Type:</strong> {{listingType}}</p>
+        {{#if category}}
+          <p><strong>Category:</strong> {{category}}</p>
+        {{/if}}
+        {{#if price}}
+          <p><strong>Price:</strong> ${{price}}</p>
+        {{/if}}
+      </div>
+
+      {{#if reason}}
+        <div class='reason-box'>
+          <h4>Reason for Rejection:</h4>
+          <p>{{reason}}</p>
+        </div>
+      {{/if}}
+
+      <div class='info-box'>
+        <h3>What You Can Do:</h3>
+        <ul>
+          <li>📝 Review the reason for rejection above</li>
+          <li>✏️ Make the necessary changes to your listing</li>
+          <li>🔄 Resubmit your listing for approval</li>
+          <li>💬 Contact our support team if you need clarification</li>
+        </ul>
+      </div>
+
+      <p>We want to help you succeed! Please address the issues mentioned above and resubmit your listing.</p>
+
+      <center>
+        <a href='{{dashboardUrl}}' class='cta-button'>Edit Listing</a>
+      </center>
+
+      <p>If you have any questions or need assistance, please contact our support team at <a href='{{supportUrl}}'>Support Center</a>.</p>
+
+      <p>Best regards,<br />
+        <strong>Party-Go Team</strong></p>
+    </div>
+
+    <div class='footer'>
+      <p>This is an automated notification email. Please do not reply to this email.</p>
+      <p>&copy; {{year}} Party-Go. All rights reserved.</p>
+    </div>
+  </body>
+</html>

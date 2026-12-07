@@ -1,0 +1,18 @@
+export enum CART_ERRORS {
+  LISTING_NOT_FOUND = 'Listing not found',
+  ITEM_ALREADY_IN_CART = 'This service is already in your cart for the same date and time',
+  ITEM_NOT_IN_CART = 'Item is not in cart',
+  CART_ITEM_NOT_FOUND = 'Cart item not found',
+  CART_EMPTY = 'Cart is empty',
+  ADD_TO_CART_FAILED = 'Failed to add item to cart',
+  REMOVE_FROM_CART_FAILED = 'Failed to remove item from cart',
+  UPDATE_CART_FAILED = 'Failed to update cart item',
+  RETRIEVE_CART_FAILED = 'Failed to retrieve cart',
+  RETRIEVE_CART_ITEM_FAILED = 'Failed to retrieve cart item',
+  RETRIEVE_COUNT_FAILED = 'Failed to retrieve cart count',
+  BOOK_ALL_FAILED = 'Failed to book all items',
+  USER_NOT_FOUND = 'User not found',
+  UNAUTHORIZED_ACCESS = 'Unauthorized access to cart item',
+  LISTING_NOT_ACTIVE = 'Listing is not active',
+  LISTING_DELETED = 'Listing is deleted',
+}

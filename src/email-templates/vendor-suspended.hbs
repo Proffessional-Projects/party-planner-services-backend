@@ -1,0 +1,126 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>Vendor Account Suspended</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .header {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px 10px 0 0;
+      }
+      .content {
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 0 0 10px 10px;
+      }
+      .status-badge {
+        background: #f59e0b;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        display: inline-block;
+        font-weight: bold;
+        margin: 20px 0;
+      }
+      .info-box {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #f59e0b;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .alert-box {
+        background: #fee2e2;
+        padding: 15px;
+        border-left: 4px solid #ef4444;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .cta-button {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin: 20px 0;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #666;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class='header'>
+      <h1>⚠️ Account Suspended</h1>
+    </div>
+    <div class='content'>
+      <div class='status-badge'>Account Temporarily Suspended</div>
+
+      <p>Hello <strong>{{vendorName}}</strong>,</p>
+
+      <p>This is to inform you that your vendor account on Party-Go has been
+        temporarily suspended by our admin team.</p>
+
+      {{#if reason}}
+        <div class='info-box'>
+          <h4>Reason for Suspension:</h4>
+          <p>{{reason}}</p>
+        </div>
+      {{/if}}
+
+      <div class='alert-box'>
+        <h4>⚠️ What This Means:</h4>
+        <ul>
+          <li>❌ Your listings are no longer visible to customers</li>
+          <li>❌ You cannot create new listings</li>
+          <li>❌ New bookings are temporarily disabled</li>
+          <li>✅ Existing bookings will continue as scheduled</li>
+          <li>✅ You can still access your dashboard</li>
+        </ul>
+      </div>
+
+      <div class='info-box'>
+        <h4>📞 Next Steps:</h4>
+        <ol>
+          <li>Review the reason for suspension carefully</li>
+          <li>Contact our support team for clarification</li>
+          <li>Provide any requested information or documentation</li>
+          <li>Once resolved, your account will be reactivated</li>
+        </ol>
+      </div>
+
+      <center>
+        <a href='https://partygo.app/support' class='cta-button'>Contact Support Immediately</a>
+          Support Immediately</a>
+      </center>
+
+      <p>If you believe this suspension was made in error, please contact our
+        support team as soon as possible. We're here to help resolve this
+        matter.</p>
+
+      <p>Best regards,<br />
+        <strong>Party-Go Team</strong></p>
+    </div>
+
+    <div class='footer'>
+      <p>This is an automated notification email. Please do not reply to this
+        email.</p>
+      <p>&copy; {{year}} Party-Go. All rights reserved.</p>
+    </div>
+  </body>
+</html>

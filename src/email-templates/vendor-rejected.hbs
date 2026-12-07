@@ -1,0 +1,117 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>Vendor Account Update</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .header {
+        background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px 10px 0 0;
+      }
+      .content {
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 0 0 10px 10px;
+      }
+      .status-badge {
+        background: #ef4444;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        display: inline-block;
+        font-weight: bold;
+        margin: 20px 0;
+      }
+      .info-box {
+        background: white;
+        padding: 20px;
+        border-left: 4px solid #ef4444;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .warning-box {
+        background: #fef3c7;
+        padding: 15px;
+        border-left: 4px solid #f59e0b;
+        margin: 20px 0;
+        border-radius: 5px;
+      }
+      .cta-button {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin: 20px 0;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #666;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class='header'>
+      <h1>Vendor Account Update</h1>
+    </div>
+    <div class='content'>
+      <div class='status-badge'>Application Not Approved</div>
+
+      <p>Hello <strong>{{vendorName}}</strong>,</p>
+
+      <p>Thank you for your interest in becoming a vendor on Party-Go. After
+        careful review, we regret to inform you that your vendor account
+        application has not been approved at this time.</p>
+
+      {{#if reason}}
+        <div class='info-box'>
+          <h4>Reason for Rejection:</h4>
+          <p>{{reason}}</p>
+        </div>
+      {{/if}}
+
+      <div class='warning-box'>
+        <h4>📋 What You Can Do:</h4>
+        <ul>
+          <li>Review the feedback provided above</li>
+          <li>Ensure all required documentation is accurate and complete</li>
+          <li>Contact our support team if you need clarification</li>
+          <li>You may reapply after addressing the concerns</li>
+        </ul>
+      </div>
+
+      <p>We encourage you to review our vendor guidelines and reapply once
+        you've addressed the concerns mentioned above.</p>
+
+      <center>
+        <a href='https://partygo.app/support' class='cta-button'>Contact Support</a>
+      </center>
+
+      <p>If you believe this decision was made in error or have questions,
+        please don't hesitate to reach out to our support team.</p>
+
+      <p>Best regards,<br />
+        <strong>Party-Go Team</strong></p>
+    </div>
+
+    <div class='footer'>
+      <p>This is an automated notification email. Please do not reply to this
+        email.</p>
+      <p>&copy; {{year}} Party-Go. All rights reserved.</p>
+    </div>
+  </body>
+</html>
